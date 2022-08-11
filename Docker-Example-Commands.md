@@ -1,3 +1,4 @@
+# Commands used in demo
 **Make sure docker is installed before going any further**
 
 `docker run hello-world` 
