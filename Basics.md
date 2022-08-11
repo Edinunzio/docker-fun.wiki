@@ -37,4 +37,25 @@ Running `ls -lah` can confirm that this file directory is the standard root loca
 <img width="495" alt="Screen Shot 2022-08-11 at 4 14 14 PM" src="https://user-images.githubusercontent.com/652627/184233984-355266d8-e6b8-4668-86d4-31017357c141.png">
 
 
+List images: `docker images`
+
+<img width="552" alt="Screen Shot 2022-08-11 at 4 17 01 PM" src="https://user-images.githubusercontent.com/652627/184234456-b29a1b65-a0fc-46d9-bd97-845b9a354609.png">
+
+
+In the following example you will not be able to delete an image that is attached to a container. You have to delete the container first with: `docker rm <container id>` and then you can do `docker rmi ubuntu`
+
+
+Removing an image: `docker rmi <image-name>`
+
+<img width="621" alt="Screen Shot 2022-08-11 at 4 16 03 PM" src="https://user-images.githubusercontent.com/652627/184234295-f2ffaa1e-a370-4989-9636-a617c760abf1.png">
+
+Btw, if you don’t delete the ubuntu image, anytime you want to start a new container with that image becomes insanely fast and easy. Just re-run docker run -it ubuntu bash and you no longer have to wait for the image to be pulled, etc. It’s already on your machine and you’ll just see a new terminal open immediately. If you do delete the image, you’ll repeat the process of downloading it, etc. 
+
+Removing a container:
+`docker rm <container id>` 
+
+<img width="622" alt="Screen Shot 2022-08-11 at 4 20 32 PM" src="https://user-images.githubusercontent.com/652627/184234992-1bcb63cd-5227-4e2d-9037-4c796ff38926.png">
+
+
+
  
